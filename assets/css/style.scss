@@ -252,8 +252,21 @@ summary {
   margin-top: 32px;
 }
 
+.post-content img {
+  max-width: 100%;
+  height: auto;
+}
+
 .resigning-screenshot,
 .jailbreak-screenshot {
   max-height: 600px;
+  height: auto;
+}
+
+.group-control-img {
+  display: block;
+  max-width: min(100%, 760px);
+  max-height: 500px;
+  width: auto;
   height: auto;
 }
