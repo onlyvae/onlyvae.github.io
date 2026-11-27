@@ -8,6 +8,9 @@
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: asset_version | relative_url }}">
     <link rel="preload" as="image" href="{{ '/assets/cursors/text@8x.png' | relative_url }}" media="(any-hover: hover) and (any-pointer: fine)">
     <script src="{{ '/assets/js/cursor.js?v=' | append: asset_version | relative_url }}" defer></script>
+    {% if jekyll.environment == 'production' %}
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="eb4d66ff-6214-4313-8729-d32a4efb70c1" data-domains="onlyvae.github.io"></script>
+    {% endif %}
     {% include head-custom.html %}
     {% seo %}
   </head>
